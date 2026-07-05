@@ -33,7 +33,7 @@ Tic-Tac-Toe/
 
 Clone the Repository
 
-git clone https://github.com/your-username/tic-tac-toe.git
+git clone https://github.com/Nihalreddy8/tic-tac-toe.git
 cd tic-tac-toe
 
 Run the Project
